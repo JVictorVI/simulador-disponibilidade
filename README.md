@@ -4,6 +4,8 @@
 Este projeto contém implementações em Python relacionadas ao estudo de **disponibilidade de serviços em sistemas distribuídos**.  
 Os códigos analisam como a disponibilidade de um sistema depende da disponibilidade individual dos servidores e da quantidade mínima de servidores necessários para manter o serviço ativo.
 
+Além das implementações, o projeto também conta com um **relatório completo**, no qual são descritos os procedimentos adotados, os resultados obtidos e uma análise detalhada do comportamento do sistema para diferentes configurações de parâmetros.
+
 O projeto está dividido em **três partes principais**.
 
 ---
@@ -11,7 +13,6 @@ O projeto está dividido em **três partes principais**.
 # 1. Cálculo Analítico da Disponibilidade
 
 Arquivo: disponibilidade_servidores.py
-
 
 Este script calcula a **disponibilidade do serviço de forma analítica**, considerando:
 
@@ -36,7 +37,6 @@ Os resultados são organizados em uma **tabela** e também são gerados **gráfi
 
 Arquivo: simulador_estocastico.py
 
-
 Este script implementa uma **simulação probabilística** para estimar a disponibilidade do serviço.
 
 Em cada execução da simulação:
@@ -59,7 +59,6 @@ O objetivo da simulação é:
 
 Arquivo sugerido: calculo_n_minimo
 
-
 Este script calcula **quantos servidores são necessários** para atingir determinados níveis de disponibilidade do serviço.
 
 Neste caso específico, considera-se que:
@@ -75,6 +74,19 @@ O código calcula automaticamente o **número mínimo de servidores necessários
 - 99.999%
 
 Os resultados são exibidos em forma de **tabela no terminal**.
+
+---
+
+# 4. Relatório
+
+O projeto inclui um relatório acadêmico que apresenta:
+
+- a dedução da fórmula de disponibilidade
+- a implementação computacional do modelo
+- os resultados obtidos para diferentes cenários
+- a comparação entre abordagem analítica e simulação
+- a análise dos gráficos e comportamento do sistema
+- a discussão sobre o impacto dos parâmetros `n`, `k` e `p`
 
 ---
 
